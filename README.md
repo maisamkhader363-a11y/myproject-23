@@ -1,2 +1,13 @@
-# myproject-23
-this is test repo
+#include<iostream>
+#include<cmath>
+using namespace std;
+int main()
+{
+	int radius;
+	cout << "Enter the radius of the circle";
+	cin >> radius;
+	double area = 3.14 *pow(radius,2);
+	cout << "the radius is:" << radius << endl;
+	cout << "the area of the circle is :" << area << endl;
+	return 0;
+}
